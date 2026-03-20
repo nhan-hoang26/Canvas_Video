@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Canvas + Video Edge Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="media-box">
+            <h3>Video Gốc</h3>
+            <video id="myVideo" controls width="480" height="360" loop muted>
+                <source src="sample.mp4" type="video/mp4">
+                Trình duyệt của bạn không hỗ trợ thẻ video.
+            </video>
+        </div>
+        <div class="media-box">
+            <h3>Ảnh Biên Cạnh (Canvas)</h3>
+            <canvas id="myCanvas" width="480" height="360"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
